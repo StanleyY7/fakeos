@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@cucumber/cucumber": "^9.1.0"
+    "@cucumber/cucumber": "^13.3.0"
   },
   "scripts": {
     "test": "cucumber-js"
